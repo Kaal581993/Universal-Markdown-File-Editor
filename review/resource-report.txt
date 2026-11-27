@@ -1,0 +1,16 @@
+GUI capture: /home/kaal/Desktop/Projects/Markleaf/review/markleaf-code.png
+GUI capture: /home/kaal/Desktop/Projects/Markleaf/review/markleaf-markdown.png
+Measurement: offscreen native GUI; C++ file, Markdown preview, project explorer; AI and terminal unopened
+Sample wall time: 5377.23 ms
+Idle CPU time: 3.31484 ms
+Idle CPU (one core): 0.0616459%
+VmHWM:	   72604 kB
+VmRSS:	   72604 kB
+Threads:	6
+Pss:               34854 kB
+Private_Clean:      2312 kB
+Private_Dirty:     29444 kB
+GPU device descriptors: none
+Child processes: 
+Screenshots are Qt widget captures; desktop compositor and model resource use are excluded.
+GUI capture: /home/kaal/Desktop/Projects/Markleaf/review/markleaf-ai.png
